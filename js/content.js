@@ -17,7 +17,7 @@ window.portfolioContent = {
       organization: "LLMATCH, Matsuo-Iwasawa Laboratory, The University of Tokyo",
       period: "Oct 2026 — Present",
       points: [
-        "Researching inference optimization for vision-language-action agents that play Minecraft through screen input and computer use.",
+        "Researching inference optimization for VLM agent that play Minecraft through screen input and computer use.",
         "Built a lightweight fine-tuned local VLM agent that can survive from creeper explosion.",
       ],
     },
