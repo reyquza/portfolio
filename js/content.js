@@ -32,7 +32,7 @@ window.portfolioContent = {
     {
       role: "Research Intern (Data Science)",
       organization: "Goda Laboratory, Department of Chemistry, The University of Tokyo",
-      period: "Sep 2026 — Present",
+      period: "Sep 2026 — Nov 2026",
       points: [
         "Developing AI to detect Parkinson's disease from fruit-fly movement as an alternative to mice.",
         "Built the pipeline from raw laboratory video as AI lead using PyTorch, YOLO; work in English in an international team.",
@@ -65,7 +65,6 @@ window.portfolioContent = {
       },
       links: [
         { label: "GitHub ↗", url: "https://github.com/reyquza/study-app" },
-        { label: "Deployed ↗", url: "https://nextlearn-7ey4.onrender.com"},
       ],
     },
     {
