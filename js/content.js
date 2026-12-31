@@ -86,6 +86,9 @@ window.portfolioContent = {
         src: "./assets/suika_demo.png",
         alt: "Watermelon Game",
       },
+      links: [
+        { label: "GitHub ↗", url: "https://github.com/reyquza/Waltermelon-game" },
+      ],
     },
     {
       type: "Web Application",
