@@ -18,7 +18,7 @@ window.portfolioContent = {
       period: "Oct 2026 — Present",
       points: [
         "Researching inference optimization for VLM agent that play Minecraft through screen input and computer use.",
-        "Built a lightweight fine-tuned local VLM agent that can survive from creeper explosion.",
+        "Built a lightweight local VLM agent that can survive from creeper explosion.",
       ],
     },
     {
@@ -75,6 +75,16 @@ window.portfolioContent = {
       image: {
         src: "./assets/cpu_img.jpg",
         alt: "Handmade CPU",
+      },
+    },
+    {
+      type: "Game Dev",
+      title: "Watermelon Game Clone",
+      description: "Built a library-free Watermelon Game clone in pure C for terminals, featuring a scratch-built rigid-body physics engine and an explosive merge mechanic. Reduced bandwidth by 400x (5 MB/s to 11 KB/s) via diff-based rendering and sub-character anti-aliasing.",
+      technologies: ["C", "Physics Simulation", "Terminal UI"],
+      image: {
+        src: "./assets/suika_demo.png",
+        alt: "Watermelon Game",
       },
     },
     {
